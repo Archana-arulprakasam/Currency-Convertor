@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Convertor</title>
+    <link rel ="stylesheet" href = "style.css">
+</head>
+<body>
+    <div class = "container">
+        <h1>Currency Convertor</h1>
+        <p> Convert your money easily</p>
+        <!-- Ammount section-->
+        <div class = "amount-section">
+            <label for="amount">Enter Amount</label>
+            <input 
+            type = "number"
+            id ="amount"
+            placeholder="Enter amount"
+            min = "0"
+            >
+
+
+        </div>
+        <!--Currency section-->
+        <div class = "currency-section">
+            <div class ="currency-box">
+                <label for ="fromCurrency">From</label>
+                <select id ="fromCurrency">
+                    <option value = "INR">INR - Indian Rupee</option>
+                    <option value = "USD">USD - US Dollar</option>
+                    <option value = "EUR">EUR - Euro</option>
+                    <option value = "GBP">GBP - British Pound</option>
+                    <option value = "JPY">JPY - Japanese Yen </option>
+                 </select>
+            </div>
+            <!--swap button-->
+        
+        <button type ="button" id="swap">⇄</button>
+        <!--To currency-->
+        <div class = "currency-box">
+            <label for ="toCurrency">To</label>
+                <select id ="toCurrency">
+                    <option value = "INR">INR - Indian Rupee</option>
+                    <option value = "USD">USD - US Dollar</option>
+                    <option value = "EUR">EUR - Euro</option>
+                    <option value = "GBP">GBP - British Pound</option>
+                    <option value = "JPY">JPY - Japanese Yen </option>
+                 </select>
+        </div>
+    </div>
+        <!--Convert button-->
+        <button type ="button" id="convert">
+            Convert
+        </button>
+        <!--Result section-->
+        <div class = "result-section">
+            <h2 id ="result">Convert Amount</h2>
+            <p id="rate">Exchange rate will appear here</p>
+        </div>
+    </div>
+        
+        <script src="script.js"></script>
+</body>
+</html>
